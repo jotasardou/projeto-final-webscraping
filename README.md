@@ -61,7 +61,7 @@ projeto-final-webscraping/
 
 ### Padrão de nomenclatura dos PDFs
 
-`{classe}_{principio_ativo}.pdf` — exemplo: `antibiotico_amoxicilina.pdf`.
+`{nome_medicamenteo}_{Classe Terapêutica}.pdf` — exemplo: `	losartana_potássica_anti-hipertensivos.pdf`.
 
 ## Como reproduzir
 
