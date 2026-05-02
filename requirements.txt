@@ -1,0 +1,2 @@
+# Arquivo destinado para listar as dependências do projeto, facilitando a instalação e o gerenciamento dos pacotes necessários para a execução do código.
+
