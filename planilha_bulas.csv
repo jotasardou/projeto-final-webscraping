@@ -1,0 +1,31 @@
+medicamento,classe,principio_ativo,subclasse,arquivo_pdf,responsavel
+Ácido Acetilsalicílico,analgesicos,ácido acetilsalicílico,AINE / Salicilato,analgesico_acido_acetilsalicilico.pdf,Luiza Rodrigues
+Cetoprofeno,analgesicos,cetoprofeno,AINE,analgesico_cetoprofeno.pdf,Luiza Rodrigues
+Diclofenaco,analgesicos,diclofenaco,AINE,analgesico_diclofenaco.pdf,Luiza Rodrigues
+Dipirona,analgesicos,dipirona,Analgésico não-opioide,analgesico_dipirona.pdf,Luiza Rodrigues
+Fentanil,analgesicos,fentanil,Analgésico opioide,analgesico_fentanil.pdf,Luiza Rodrigues
+Ibuprofeno,analgesicos,ibuprofeno,AINE,analgesico_ibuprofeno.pdf,Luiza Rodrigues
+Meloxicam,analgesicos,meloxicam,AINE seletivo COX-2,analgesico_meloxicam.pdf,Luiza Rodrigues
+Naproxeno,analgesicos,naproxeno,AINE,analgesico_naproxeno.pdf,Luiza Rodrigues
+Nimesulida,analgesicos,nimesulida,AINE seletivo COX-2,analgesico_nimesulida.pdf,Luiza Rodrigues
+Paracetamol,analgesicos,paracetamol,Analgésico não-opioide,analgesico_paracetamol.pdf,Luiza Rodrigues
+Amoxicilina,antibioticos,amoxicilina,Betalactâmico / Penicilina,antibiotico_amoxicilina.pdf,Karyne Alencar
+Azitromicina,antibioticos,azitromicina,Macrolídeo,antibiotico_azitromicina.pdf,Karyne Alencar
+Cefalexina,antibioticos,cefalexina,Cefalosporina 1ª geração,antibiotico_cefalexina.pdf,Karyne Alencar
+Ciprofloxacino,antibioticos,ciprofloxacino,Fluoroquinolona,antibiotico_ciprofloxacino.pdf,Karyne Alencar
+Doxiciclina,antibioticos,doxiciclina,Tetraciclina,antibiotico_doxicilina.pdf,Karyne Alencar
+Flagyl (Metronidazol),antibioticos,metronidazol,Nitroimidazólico,antibiotico_flagyl.pdf,Karyne Alencar
+Keflex (Cefalexina),antibioticos,cefalexina,Cefalosporina 1ª geração,antibiotico_keflex.pdf,Karyne Alencar
+Klaricid (Claritromicina),antibioticos,claritromicina,Macrolídeo,antibiotico_klaricid.pdf,Karyne Alencar
+Oxalocina (Ofloxacino),antibioticos,ofloxacino,Fluoroquinolona,antibiotico_oxalocina.pdf,Karyne Alencar
+Sulfametoxazol + Trimetoprima,antibioticos,sulfametoxazol,Sulfonamida,antibiotico_sulfametoxazol.pdf,Karyne Alencar
+Atenolol,anti_hipertensivos,atenolol,Betabloqueador,anti_hipertensivo_atenolol.pdf,João Pedro Sardou
+Captopril,anti_hipertensivos,captopril,IECA,anti_hipertensivo_captopril.pdf,João Pedro Sardou
+Carvedilol,anti_hipertensivos,carvedilol,Betabloqueador (alfa/beta),anti_hipertensivo_carvedilol.pdf,João Pedro Sardou
+Losartana,anti_hipertensivos,losartana potássica,BRA (Bloqueador do Receptor da Angiotensina II),anti_hipertensivo_losartana.pdf,João Pedro Sardou
+Metildopa,anti_hipertensivos,metildopa,Agonista alfa-2 central,anti_hipertensivo_metildopa.pdf,João Pedro Sardou
+Olmesartana,anti_hipertensivos,olmesartana,BRA,anti_hipertensivo_olmesartana.pdf,João Pedro Sardou
+Propranolol,anti_hipertensivos,propranolol,Betabloqueador,anti_hipertensivo_propranolol.pdf,João Pedro Sardou
+Ramipril,anti_hipertensivos,ramipril,IECA,anti_hipertensivo_ramipril.pdf,João Pedro Sardou
+Telmisartana,anti_hipertensivos,telmisartana,BRA,anti_hipertensivo_telmisartana.pdf,João Pedro Sardou
+Valsartana,anti_hipertensivos,valsartana,BRA,anti_hipertensivo_valsartana.pdf,João Pedro Sardou

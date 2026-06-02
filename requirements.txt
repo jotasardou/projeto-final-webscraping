@@ -1,2 +1,21 @@
 # Arquivo destinado para listar as dependências do projeto, facilitando a instalação e o gerenciamento dos pacotes necessários para a execução do código.
 
+# Extração e leitura de PDFs
+PyPDF2
+
+# Manipulação de dados
+pandas
+numpy
+
+# Visualização
+matplotlib
+seaborn
+wordcloud
+
+# NLP e Machine Learning
+nltk
+scikit-learn
+
+# Notebook
+jupyter
+ipykernel
